@@ -11,3 +11,6 @@ Welcome to the memo1 wiki!
 
 # javascript
 * [logging 기초](javascript-logging-기초)
+
+# java
+* [I/O stream memory overhead](java-I-O-stream-memory-overhead)

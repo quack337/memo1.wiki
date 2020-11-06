@@ -99,3 +99,6 @@ console.debug(msg) DEBUG
 따라서 console.debug(msg) 출력으 보이지 않는다.
 
 ![log level](/quack337/memo1/blob/main/images/log-level.gif)
+
+## 원문
+https://dev.to/ackshaey/level-up-your-javascript-browser-logs-with-these-console-log-tips-55o2?utm_source=digest_mailer&utm_medium=email&utm_campaign=digest_email

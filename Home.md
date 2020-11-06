@@ -9,3 +9,5 @@ Welcome to the memo1 wiki!
 * [JSTL](JSTL)
 * [spring form](spring-form)
 
+# javascript
+* [logging 기초](javascript-logging-기초)

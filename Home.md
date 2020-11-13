@@ -2,7 +2,7 @@ Welcome to the memo1 wiki!
 
 # spring
 * [pom.xml](pom.xml)
-* [appliation.properties](appliation.properties)
+* [application.properties](application.properties)
 * [spring form](spring-form)
 
 # jsp

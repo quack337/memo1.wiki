@@ -14,3 +14,6 @@ Welcome to the memo1 wiki!
 
 # java
 * [I/O stream memory overhead](java-I-O-stream-memory-overhead)
+
+# jpa
+* [JPA](JPA)

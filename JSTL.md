@@ -9,6 +9,8 @@
 </c:if>
 
 <c:url var="R" value="/" />
+<link rel="stylesheet" type="text/css" href="${R}common.css">
+<script src="${R}common.js"></script>
 ```
 
 # fmt
